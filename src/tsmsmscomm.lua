@@ -1,3 +1,6 @@
+
+-- Модуль реализующий выполнение shell-команд из разрешённого списка.
+
 local uci = require "luci.model.uci".cursor()
 local sys = require "luci.sys"
 
